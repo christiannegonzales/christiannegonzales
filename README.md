@@ -1,16 +1,21 @@
-## Hi there 👋
+## Christianne  Gonzales
 
-<!--
-**christiannegonzales/christiannegonzales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior health economist and trained in pharmacy: based in Stockholm.
 
-Here are some ideas to get you started:
+MMSc, Health Economics, Policy and Management — Karolinska Institutet
+Swedish Institute Scholarship for Global Professionals (2024–2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Current work**
+Cost-utility analysis of treatment strategies in metastatic castration-resistant
+prostate cancer — partitioned survival model using patient-level data from the
+ProBio platform trial, conducted from a Swedish healthcare perspective in
+adherence to TLV guidelines. Submitted Spring 2026.
+
+**Selected publications**
+- Cost-effectiveness analysis of empagliflozin for CKD in the Philippines.
+  *Journal of Medical Economics*, 2026.
+- Cost-of-illness analysis of CKD management in the Philippines.
+  *Journal of Medical Economics*, 2025.
+
+**Portfolio**
+[cjgonzales.github.io](https://cjgonzales.github.io)
