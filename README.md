@@ -18,4 +18,4 @@ adherence to TLV guidelines. Submitted Spring 2026.
   *Journal of Medical Economics*, 2025.
 
 **Portfolio**
-[cjgonzales.github.io](https://cjgonzales.github.io)
+[christiannegonzales.github.io](https://christiannegonzales.github.io)
